@@ -1,15 +1,15 @@
-# 🔍 Clustering & Anomaly Detection Summary (Iris Dataset)
+#  Clustering & Anomaly Detection Summary (Iris Dataset)
 
-## 📘 Dataset Overview
+##  Dataset Overview
 
 **Dataset:** Iris (Fisher’s Iris Flower Dataset)  
 **Source:** Built-in dataset from `sklearn.datasets.load_iris`  
 **Samples:** 150 observations  
 **Features:** 4 continuous numeric attributes  
-- 🌿 *Sepal Length* (cm)  
-- 🌿 *Sepal Width* (cm)  
-- 🌸 *Petal Length* (cm)  
-- 🌸 *Petal Width* (cm)  
+-  *Sepal Length* (cm)  
+-  *Sepal Width* (cm)  
+-  *Petal Length* (cm)  
+-  *Petal Width* (cm)  
 
 **Target Classes (Species):**
 - *Setosa* (50 samples)
@@ -21,9 +21,9 @@ Perform unsupervised clustering (K-Means, DBSCAN) and anomaly detection (KNN Dis
 
 ---
 
-## 📊 Clustering Results
+##  Clustering Results
 
-### ✅ K-Means Clustering
+### K-Means Clustering
 - **Optimal Clusters (k):** 2 (determined by silhouette score)
 - **Average Silhouette Score:** **0.65** (good separation)
 - **Accuracy (mapped to species):** **67.2%**
@@ -35,7 +35,7 @@ This reflects their natural overlap in petal size and shape, which often confuse
 
 ---
 
-### ✅ DBSCAN Clustering
+###  DBSCAN Clustering
 - **Suggested `eps` value:** **0.395**
 - **`minPts`:** 5 (based on number of features + 1)
 - **Clusters Identified:** 4 (including one major noise group)
@@ -49,7 +49,7 @@ While it identifies dense regions, the overlapping feature space of these specie
 
 ---
 
-## ⚠️ Anomaly Detection Results
+##  Anomaly Detection Results
 
 | Method              | Outliers Detected |
 |---------------------|------------------:|
@@ -58,13 +58,13 @@ While it identifies dense regions, the overlapping feature space of these specie
 | **LOF (Local Outlier Factor)** | 7 |
 | **DBSCAN Noise Points** | 68 |
 
-### 🔄 Overlap Among Methods
+###  Overlap Among Methods
 - **All four methods agreed on:** 5 anomalies  
 - Strong overlap between **KNN**, **Isolation Forest**, and **LOF**, confirming consistent anomaly detection.
 
 ---
 
-### 📈 Anomalies by Species
+###  Anomalies by Species
 
 | Method | Setosa (%) | Versicolor (%) | Virginica (%) |
 |:--------|------------:|---------------:|---------------:|
@@ -79,7 +79,7 @@ While it identifies dense regions, the overlapping feature space of these specie
 
 ---
 
-## 🧠 Conclusions
+##  Conclusions
 
 1. **K-Means**
    - Performs well for well-separated clusters like *Setosa*.
@@ -103,7 +103,7 @@ While it identifies dense regions, the overlapping feature space of these specie
 
 ---
 
-### 📁 Output Files Generated
+###  Output Files Generated
 
 All plots and outputs are saved under:
 
