@@ -1,13 +1,13 @@
-## 📊 **Model Performance Summary**
+##  **Model Performance Summary**
 
-### 🧠 Task Overview
+###  Task Overview
 
 The classification task aimed to **distinguish between nonspam and spam messages** using **Support Vector Machines (SVM)** and **Bernoulli Naive Bayes** models.
 The experiment demonstrates **strong model performance** with effective spam detection and low false-positive rates.
 
 ---
 
-### 📚 **Dataset Description**
+###  **Dataset Description**
 
 | Attribute            | Details                                                                                                                                                                                                     |
 | -------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -21,12 +21,12 @@ The experiment demonstrates **strong model performance** with effective spam det
 | **Description**      | Each observation represents an email, with features representing word or character frequency (e.g., “make”, “address”, “free”, “money”), and statistical measures like average/longest capital letter runs. |
 | **Example Features** | `word_freq_free`, `word_freq_money`, `char_freq_$`, `capital_run_length_average`                                                                                                                            |
 
-> 💡 *The dataset is widely used for text classification and spam detection benchmarking.
+>  *The dataset is widely used for text classification and spam detection benchmarking.
 > In this project, features were binarized (1 if frequency > 0, else 0) for compatibility with Bernoulli Naive Bayes.*
 
 ---
 
-### ✅ **Key Metrics (Bernoulli Naive Bayes)**
+### **Key Metrics (Bernoulli Naive Bayes)**
 
 | Metric        | R Implementation | Python Implementation | Interpretation                                   |
 | :------------ | :--------------: | :-------------------: | :----------------------------------------------- |
@@ -37,7 +37,7 @@ The experiment demonstrates **strong model performance** with effective spam det
 
 ---
 
-### 📌 **Class-wise Performance**
+###  **Class-wise Performance**
 
 #### **Nonspam (Positive Class)**
 
@@ -55,7 +55,7 @@ The experiment demonstrates **strong model performance** with effective spam det
 
 ---
 
-### 📈 **Highlights**
+###  **Highlights**
 
 * **High AUC and precision** demonstrate excellent ability to separate spam from legitimate messages.
 * **Python version outperforms the R version** in overall accuracy and nonspam recall, likely due to better data handling and binarization consistency.
@@ -64,7 +64,7 @@ The experiment demonstrates **strong model performance** with effective spam det
 
 ---
 
-### 🧾 **Conclusion**
+###  **Conclusion**
 
 The **Spambase dataset** experiment shows that **Bernoulli Naive Bayes** is a reliable model for email spam filtering, achieving **~90% accuracy** and **AUC ≈ 0.95**.
 Its simplicity and performance make it ideal for rapid experimentation and educational demonstrations within the **Arabic ML Toolkit** project.
