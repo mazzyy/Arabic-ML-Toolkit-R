@@ -1,8 +1,8 @@
-# 🧠 Semi-Supervised Learning Summary – *Iris & PIMA Datasets (Python Implementation)*
+#  Semi-Supervised Learning Summary – *Iris & PIMA Datasets (Python Implementation)*
 
 ---
 
-## 📊 Final Results Overview
+##  Final Results Overview
 
 | Dataset  | Method              | Accuracy | Pseudo-Label Accuracy |
 | -------- | ------------------- | -------- | --------------------- |
@@ -17,7 +17,7 @@
 
 ---
 
-## 🌸 **IRIS Dataset Insights**
+##  **IRIS Dataset Insights**
 
 * **Baseline Accuracy (Supervised with 10% labeled data):** 86.67%
   The model performs well even with limited labeled examples due to the simplicity and separability of Iris features.
@@ -25,30 +25,30 @@
 * **Co-Training:** Stable but slightly lower performance (**83.33%**) — affected by feature view splits and noisy co-labeling.
 * **Label Propagation:** Reached **66.67%**, reflecting limited success on multi-class separation.
 
-📈 *Observation:*
+ *Observation:*
 Self-Training clearly dominated here by leveraging high-confidence predictions to expand the labeled dataset effectively.
 
-✅ **Best Semi-Supervised Method:** Self-Training
-❌ **Least Effective:** Label Propagation
+ **Best Semi-Supervised Method:** Self-Training
+ **Least Effective:** Label Propagation
 
 ---
 
-## 🧬 **PIMA Diabetes Dataset Insights**
+##  **PIMA Diabetes Dataset Insights**
 
 * **Baseline Accuracy (10% labeled data):** 74.51%
 * **Self-Training:** Slight improvement to **76.47%**, indicating moderate benefit from pseudo-labeled data.
 * **Co-Training:** Performed comparably (**72.55%**) but sensitive to view partitioning.
 * **Label Propagation:** Achieved **75.49%**, showing stability though limited enhancement.
 
-📈 *Observation:*
+ *Observation:*
 Performance variations were small — the unlabeled data added marginal value, possibly due to overlapping feature space and noisy medical attributes.
 
-✅ **Best Semi-Supervised Method:** Self-Training (by a small margin)
-⚠️ **Co-Training and Label Propagation:** Performed comparably to baseline without significant gains.
+ **Best Semi-Supervised Method:** Self-Training (by a small margin)
+ **Co-Training and Label Propagation:** Performed comparably to baseline without significant gains.
 
 ---
 
-## 🔎 **General Conclusions**
+##  **General Conclusions**
 
 * **Self-Training** is the most robust and consistently improving semi-supervised method across datasets.
 * **Co-Training** depends heavily on how features are split into independent “views.”
@@ -61,4 +61,4 @@ Performance variations were small — the unlabeled data added marginal value, p
 
 ---
 
-✅ *This report corresponds to the Python implementation of the Semi-Supervised Learning Toolkit (Self-Training, Co-Training, Label Propagation) applied to the Iris and PIMA datasets. All plots have been saved in the `/plots` directory.*
+✅*This report corresponds to the Python implementation of the Semi Supervised Learning Toolkit (Self Training, Co Training, Label Propagation) applied to the Iris and PIMA datasets. All plots have been saved in the `/plots` directory.*
